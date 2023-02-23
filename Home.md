@@ -20,7 +20,7 @@ docker-compose -f /path/to/repo/deployment/docker-compose.yml --env-file /path/t
 See more on the following diagram; \
 [deployment-life-cycle-v1](https://user-images.githubusercontent.com/17517090/220856416-150cf0d0-12d1-463b-b81d-fb25fa238b4f.png)
 
-After build operation completed, backend module will start populating cities from CSV file (see [cities.csv](./city-list-api/city-list-rest/src/main/resources/data/cities.csv)). \
+After build operation completed, backend module will start populating cities from CSV file (see [cities.csv](https://github.com/maemresen/city-list/blob/main/city-list-api/city-list-rest/src/main/resources/data/cities.csv)). \
 Meanwhile, you can start using application.
 
 You can check running containers. It should be similar to something following; \
