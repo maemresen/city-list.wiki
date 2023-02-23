@@ -48,8 +48,8 @@ By updating name field and clicking **Save** button, city name updated. \
 
 By clicking **Delete Photo** photo of the city will be deleted. \
 After selecting file with file picker, by clicking **Upload Photo** button \ 
-photo for the city will be saved and related with city. \
-and screen will become similar to the previous screen shot
+photo for the city will be saved and related to city. \
+and screen will become similar to the previous screenshot
 ![ss-edit-without-photo](https://user-images.githubusercontent.com/17517090/220855317-89b08734-c37a-4952-91d2-dbc865206366.png)
 
 
@@ -57,7 +57,7 @@ and screen will become similar to the previous screen shot
 Environment variables at .env (see [.env](https://github.com/maemresen/city-list/blob/main/deployment/.env)) are important. Host and Port values for backend and front-end modules are stored at this variable.
 
 ## IMPORTANT NOTE 2
-If you change the values then you the see the affects of your change you shuld build images by running the following command
+If you change the values, you should build images by running the following command
 ````bash
  docker-compose -f /path/to/repo/deployment/docker-compose.yml build --no-cache
 ````
