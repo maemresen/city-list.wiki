@@ -1,6 +1,16 @@
 # Motivation
 The main motivation of this project is listing and editing cities in the world.
 
+# Bootstrap
+To bootstrap project on your local easily with docker-compose [Quick Start](./quick-start.md) could be checked 
+
+After bootstrap;
+* UI will be accessible from http://localhost:4000 (**if you use default values**)
+* API documentation will be accessible from http://localhost:4080/api/swagger-ui/index.html
+* Also with with default values there will be download folder created on your host machine under [deployment](./deployment) folder. \
+  And all uploaded files will be stored under this folder.
+
+
 # System User & Roles
 There are three role exists on the system.
 
@@ -17,13 +27,4 @@ There are three role exists on the system.
 | admin    	| admin    	| ROLE_ADMIN      	|
 | edit     	| admin    	| ROLE_ALLOW_EDIT 	|
 | read     	| admin    	| ROLE_READ_ONLY  	|
-
-# Bootstrap
-To bootstrap project on your local easily with docker-compose [Quick Start](./quick-start.md) could be checked 
-
-After bootstrap;
-* UI will be accessible from http://localhost:4000 (**if you use default values**)
-* API documentation will be accessible from http://localhost:4080/api/swagger-ui/index.html
-* Also with with default values there will be download folder created on your host machine under [deployment](./deployment) folder. \
-  And all uploaded files will be stored under this folder.
 
