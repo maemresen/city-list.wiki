@@ -44,13 +44,14 @@ by clicking **Edit**, user will be redirected to edit City screen
 # Editing Cities
 If the city has photo; name and photo of the city will shown to the user as follows; \
 By updating name field and clicking **Save** button, city name updated. \
-![ss-edit-with-photo](./documentation/screenshots/ss-edit-with-photo.png)
+![ss-edit-with-photo](https://user-images.githubusercontent.com/17517090/220855295-c9253882-9ce6-417a-bdaa-c94078d36dbe.png)
 
 By clicking **Delete Photo** photo of the city will be deleted. \
 After selecting file with file picker, by clicking **Upload Photo** button \ 
 photo for the city will be saved and related with city. \
 and screen will become similar to the previous screen shot
-![ss-edit-without-photo](./documentation/screenshots/ss-edit-without-photo.png)
+![ss-edit-without-photo](https://user-images.githubusercontent.com/17517090/220855317-89b08734-c37a-4952-91d2-dbc865206366.png)
+
 
 ## IMPORTANT NOTE 1
 Environment variables at .env (see [.env](./deployment/.env)) are important. Host and Port values for backend and front-end modules are stored at this variable.
