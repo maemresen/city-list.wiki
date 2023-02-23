@@ -1,5 +1,3 @@
-
-# The Big Picture
 The project consists of the following modules;
 1. PostgreSQL Database
 2. Spring Boot RESTful Webservice
