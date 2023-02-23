@@ -3,7 +3,7 @@
 - Docker Environment should be installed
 - Also, docker-compose is a must
 
-# Deployment
+# Quick Start
 All the deployment-related files are placed under the deployment (see [deployment](./deployment)) folder under the repo.
 
 Clone project to your local
