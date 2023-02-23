@@ -47,7 +47,7 @@ By updating name field and clicking **Save** button, city name updated. \
 ![ss-edit-with-photo](https://user-images.githubusercontent.com/17517090/220855295-c9253882-9ce6-417a-bdaa-c94078d36dbe.png)
 
 By clicking **Delete Photo** photo of the city will be deleted. \
-After selecting file with file picker, by clicking **Upload Photo** button \ 
+After selecting file with file picker, by clicking **Upload Photo** button \
 photo for the city will be saved and related to city. \
 and screen will become similar to the previous screenshot
 ![ss-edit-without-photo](https://user-images.githubusercontent.com/17517090/220855317-89b08734-c37a-4952-91d2-dbc865206366.png)
