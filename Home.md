@@ -54,7 +54,7 @@ and screen will become similar to the previous screen shot
 
 
 ## IMPORTANT NOTE 1
-Environment variables at .env (see [.env](./deployment/.env)) are important. Host and Port values for backend and front-end modules are stored at this variable.
+Environment variables at .env (see [.env](https://github.com/maemresen/city-list/blob/main/deployment/.env)) are important. Host and Port values for backend and front-end modules are stored at this variable.
 
 ## IMPORTANT NOTE 2
 If you change the values then you the see the affects of your change you shuld build images by running the following command
