@@ -32,7 +32,7 @@ Open browser and open http://localhost:4000/sign-in
 After sign in you will be redirected to home page
 As you can see on the screenshot at app bar, full name and role of the user are visible. \
 For example in this screenshot, our user's full name is **EDIT USER** and it has **ROLE_ALLOW_EDIT**
-![ss-home](./documentation/screenshots/ss-home.png)
+![ss-home](https://user-images.githubusercontent.com/17517090/220855598-1d716edf-d851-49f3-81a8-98cd39892fe4.png)
 
 # Listing Cities
 To list cities navigate to /cities path. A page on the following screenshot will be shown to the user \
