@@ -1,10 +1,10 @@
 **Pre-requisites**
 - deployment scripts are based on docker-compose.
 - Docker Environment should be installed
-- Also docker-compose is a must
+- Also, docker-compose is a must
 
 # Deployment
-All the deployment related files are placed under deployment (see [deployment](./deployment)) folder under the repo.
+All the deployment-related files are placed under the deployment (see [deployment](./deployment)) folder under the repo.
 
 Clone project to your local
 
@@ -18,7 +18,7 @@ You could follow the process with the following command
 docker-compose -f /path/to/repo/deployment/docker-compose.yml --env-file /path/to/repo/deployment/.env up -d
 ````
 See more on the following diagram; \
-[Deployment Life-Cycle](./documentation/deployment-life-cycle-v1.png)
+[deployment-life-cycle-v1](https://user-images.githubusercontent.com/17517090/220856416-150cf0d0-12d1-463b-b81d-fb25fa238b4f.png)
 
 After build operation completed, backend module will start populating cities from CSV file (see [cities.csv](./city-list-api/city-list-rest/src/main/resources/data/cities.csv)). \
 Meanwhile, you can start using application.
