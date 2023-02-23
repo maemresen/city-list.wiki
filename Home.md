@@ -7,7 +7,7 @@ To bootstrap project on your local easily with docker-compose [Quick Start](./qu
 After bootstrap;
 * UI will be accessible from http://localhost:4000 (**if you use default values**)
 * API documentation will be accessible from http://localhost:4080/api/swagger-ui/index.html
-* Also with with default values there will be download folder created on your host machine under [deployment](./deployment) folder. \
+* Also with with default values there will be download folder created on your host machine under [Quick Start](https://github.com/maemresen/city-list/wiki/Quick-Start) \
   And all uploaded files will be stored under this folder.
 
 
