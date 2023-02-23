@@ -24,10 +24,10 @@ After build operation completed, backend module will start populating cities fro
 Meanwhile, you can start using application.
 
 You can check running containers. It should be similar to something following; \
-![ss-docker-ps](./documentation/screenshots/ss-docker-ps.png)
+![ss-docker-ps](https://user-images.githubusercontent.com/17517090/220855102-e1ed7b15-d777-4c87-99fd-5024f89fd57c.png)
 
 Open browser and open http://localhost:4000/sign-in
-![ss-sign-in](./documentation/screenshots/ss-sign-in.png)
+![ss-sign-in](https://user-images.githubusercontent.com/17517090/220855179-f422f714-4de3-4da3-8cc2-a0a9d8ed250b.png)
 
 After sign in you will be redirected to home page
 As you can see on the screenshot at app bar, full name and role of the user are visible. \
