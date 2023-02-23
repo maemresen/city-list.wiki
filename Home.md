@@ -1,5 +1,3 @@
-# City List Project
-
 ## Motivation
 The main motivation of this project is listing and editing cities in the world.
 
