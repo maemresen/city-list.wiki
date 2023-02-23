@@ -1,4 +1,4 @@
-## Motivation
+# Motivation
 The main motivation of this project is listing and editing cities in the world.
 
 ## System User & Roles
@@ -26,8 +26,3 @@ After bootstrap;
 * Also with with default values there will be download folder created on your host machine under [deployment](./deployment) folder. \
   And all uploaded files will be stored under this folder.
 
-## Outline
-1. [Quick Start](./quick-start.md)
-2. [Big Picture](./big-picture.md)
-3. [Authentication & Authorization](./auth.md)
-4. [Extra](./extra.md)
