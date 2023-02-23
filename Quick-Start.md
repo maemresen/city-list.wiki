@@ -38,7 +38,7 @@ For example in this screenshot, our user's full name is **EDIT USER** and it has
 To list cities navigate to /cities path. A page on the following screenshot will be shown to the user \
 From top-left of the table, cities may search with name and \
 by clicking **Edit**, user will be redirected to edit City screen
-![ss-cities](./documentation/screenshots/ss-cities.png)
+![ss-cities](https://user-images.githubusercontent.com/17517090/220855467-936856ba-9da1-46e0-b21a-404acd993c09.png)
 
 
 # Editing Cities
