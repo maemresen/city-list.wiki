@@ -2,7 +2,7 @@
 The main motivation of this project is listing and editing cities in the world.
 
 # Bootstrap
-To bootstrap project on your local easily with docker-compose [Quick Start](https://github.com/maemresen/city-list/wiki) \ could be checked 
+To bootstrap project on your local easily with docker-compose [Quick Start](https://github.com/maemresen/city-list/wiki) could be checked 
 
 After bootstrap;
 * UI will be accessible from http://localhost:4000 (**if you use default values**)
