@@ -4,7 +4,7 @@
 - Also, docker-compose is a must
 
 # Quick Start
-All the deployment-related files are placed under the deployment (see [deployment](./deployment)) folder under the repo.
+All the deployment-related files are placed under the deployment (see [deployment](https://github.com/maemresen/city-list/tree/main/deployment)) folder under the repo.
 
 Clone project to your local
 
